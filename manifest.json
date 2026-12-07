@@ -1,0 +1,20 @@
+{
+ "files": {
+  "bus_missions.json": 1796668843,
+  "flight_missions.json": 1796668903,
+  "airports.json": 1796668903,
+  "navaids.json": 1796668903,
+  "nl_places.json": 1796668903,
+  "countries.json": 1796668903
+ },
+ "sha": {
+  "bus_missions.json": "be92c28cd30737c690d981f3159ebcfaac1f8ca5",
+  "flight_missions.json": "dc1d9b93cbf5fd02e26d1afdecef3cdedbde6085",
+  "airports.json": "f93dc1450b7ec97ef253cb536b055118548d52ac",
+  "navaids.json": "d4282725153eda8f88b98f9e25d1e690f959de6a",
+  "nl_places.json": "593d59210cae9617979b3dbeb64316cc2ac27c9d",
+  "countries.json": "0b774b95018b8e454963ab874f1c46a8ddf1d35a"
+ },
+ "updated": "2026-12-07 19:41",
+ "bus_lines": 9
+}
