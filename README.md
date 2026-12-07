@@ -6,4 +6,4 @@ Open datasets read by the in-game updater of *Fly & Drive Everywhere – Real NL
 * Airports, navaids: OurAirports (public domain)
 * Country outlines: Natural Earth (public domain)
 
-Currently 9 real bus lines.
+Currently 20 real bus lines.
